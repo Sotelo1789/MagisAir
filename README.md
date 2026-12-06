@@ -1,3 +1,9 @@
+# MagisAir
+
+A group airline booking project built with Django. The [application models](airline/models.py) connect flight routes and schedules to passengers, bookings and crew assignments. The [airline app](airline) contains the workflows and templates.
+
+## Original setup notes
+
 python -m venv myenv
 pip install -r requirements.txt
 
